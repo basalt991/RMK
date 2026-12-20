@@ -27,10 +27,10 @@
   <DMSE_Make_GrapheneMass_WoodLog.label>나무로 그래핀 4회분 제작</DMSE_Make_GrapheneMass_WoodLog.label>
   <DMSE_Make_GrapheneMass_WoodLog.description>화학연료와 나무를 사용하여 대량의 그래핀을 합성합니다.</DMSE_Make_GrapheneMass_WoodLog.description>
   <DMSE_Make_GrapheneMass_WoodLog.jobString>제작 중.</DMSE_Make_GrapheneMass_WoodLog.jobString>
-  <DMSE_Make_ComponentSpacer.label>그래핀으로 고급 부품 만들기</DMSE_Make_ComponentSpacer.label>
+  <DMSE_Make_ComponentSpacer.label>니트로갈륨으로 고급 부품 만들기</DMSE_Make_ComponentSpacer.label>
   <DMSE_Make_ComponentSpacer.description>고급 부품을 제작합니다.</DMSE_Make_ComponentSpacer.description>
   <DMSE_Make_ComponentSpacer.jobString>고급 부품 제작 중.</DMSE_Make_ComponentSpacer.jobString>
-  <DMSE_Make_ComponentSpacerBulk.label>그래핀으로 고급 부품 4개 만들기</DMSE_Make_ComponentSpacerBulk.label>
+  <DMSE_Make_ComponentSpacerBulk.label>니트로갈륨으로 고급 부품 4개 만들기</DMSE_Make_ComponentSpacerBulk.label>
   <DMSE_Make_ComponentSpacerBulk.description>고급 부품 4개를 제작합니다.</DMSE_Make_ComponentSpacerBulk.description>
   <DMSE_Make_ComponentSpacerBulk.jobString>고급 부품 제작 중.</DMSE_Make_ComponentSpacerBulk.jobString>
   <DMSE_Make_MedicineUltratech.label>번화계 약품 제작</DMSE_Make_MedicineUltratech.label>
@@ -90,13 +90,4 @@
   <MakeDMSE_Ammo_762x385mmRCannonShell_PELE.label>76.2x385mmR 포탄 (PELE-텅스틸) 5발 제작</MakeDMSE_Ammo_762x385mmRCannonShell_PELE.label>
   <MakeDMSE_Ammo_762x385mmRCannonShell_PELE.description>76.2x385mmR 포탄 (PELE-텅스틸) 5발을 제작합니다.</MakeDMSE_Ammo_762x385mmRCannonShell_PELE.description>
   <MakeDMSE_Ammo_762x385mmRCannonShell_PELE.jobString>76.2x385mmR 포탄 (PELE-텅스틸) 제작 중.</MakeDMSE_Ammo_762x385mmRCannonShell_PELE.jobString>
-  <MakeAmmo_37x250mmFlak_AP.label>37x250mmR 대공포탄 (철갑탄) 50발 제작</MakeAmmo_37x250mmFlak_AP.label>
-  <MakeAmmo_37x250mmFlak_AP.description>37x250mmR 대공포탄 (철갑탄) 50발을 제작합니다.</MakeAmmo_37x250mmFlak_AP.description>
-  <MakeAmmo_37x250mmFlak_AP.jobString>37x250mmR 대공포탄 (철갑탄) 제작 중.</MakeAmmo_37x250mmFlak_AP.jobString>
-  <MakeAmmo_37x250mmFlak_Incendiary.label>37x250mmR 대공포탄 (철갑소이탄) 50발 제작</MakeAmmo_37x250mmFlak_Incendiary.label>
-  <MakeAmmo_37x250mmFlak_Incendiary.description>37x250mmR 대공포탄 (철갑소이탄) 50발을 제작합니다.</MakeAmmo_37x250mmFlak_Incendiary.description>
-  <MakeAmmo_37x250mmFlak_Incendiary.jobString>37x250mmR 대공포탄 (철갑소이탄) 제작 중.</MakeAmmo_37x250mmFlak_Incendiary.jobString>
-  <MakeAmmo_37x250mmFlak_HE.label>37x250mmR 대공포탄 (철갑고폭탄) 50발 제작</MakeAmmo_37x250mmFlak_HE.label>
-  <MakeAmmo_37x250mmFlak_HE.description>37x250mmR 대공포탄 (철갑고폭탄) 50발을 제작합니다.</MakeAmmo_37x250mmFlak_HE.description>
-  <MakeAmmo_37x250mmFlak_HE.jobString>37x250mmR 대공포탄 (철갑고폭탄) 제작 중.</MakeAmmo_37x250mmFlak_HE.jobString>
 </LanguageData>
