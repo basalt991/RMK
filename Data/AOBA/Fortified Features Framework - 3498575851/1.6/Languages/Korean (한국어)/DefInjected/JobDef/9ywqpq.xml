@@ -28,23 +28,4 @@
   <FFF_PaintMech.reportString>메카노이드 도색 중</FFF_PaintMech.reportString>
   <FFF_WaitForPainting.reportString>도색 대기 중</FFF_WaitForPainting.reportString>
   <FFF_PaintItem.reportString>TargetA 도색 중.</FFF_PaintItem.reportString>
-  <FFF_RelocateBuilding.reportString>TargetA 이동 중.</FFF_RelocateBuilding.reportString>
-  <FFF_ReturnTowCart.reportString>TargetA 정리 중.</FFF_ReturnTowCart.reportString>
-  <FFF_ArmAerocraft.reportString>TargetA에 무장 장착 중.</FFF_ArmAerocraft.reportString>
-  <FFF_UnarmAerocraft.reportString>TargetA의 무장 탈착 중.</FFF_UnarmAerocraft.reportString>
-  <FFF_RepairAerocraft.reportString>TargetA 수리 중</FFF_RepairAerocraft.reportString>
-  <FFF_OverhaulAerocraft.reportString>TargetA 정비 중.</FFF_OverhaulAerocraft.reportString>
-  <FFF_AssembleBallisticSilo.reportString>TargetA에서 탄도 미사일 조립 중.</FFF_AssembleBallisticSilo.reportString>
-  <FFF_OperateWarRoom.reportString>작전실 콘솔 조작 중.</FFF_OperateWarRoom.reportString>
-  <FFF_FireManPortableSAM.reportString>지대공 미사일 조준 중.</FFF_FireManPortableSAM.reportString>
-  <FFF_DeliverMissileResource.reportString>TargetA에 부품 운반 중.</FFF_DeliverMissileResource.reportString>
-  <FFF_AssembleMissile.reportString>TargetA 조립 중.</FFF_AssembleMissile.reportString>
-  <FFF_LoadMissileLauncher.reportString>TargetA에 미사일 장전 중.</FFF_LoadMissileLauncher.reportString>
-  <FFF_HaulMissileToRack.reportString>TargetA에 미사일 운반 중.</FFF_HaulMissileToRack.reportString>
-  <FFF_UnloadMissileRack.reportString>TargetA에서 미사일 꺼내는 중.</FFF_UnloadMissileRack.reportString>
-  <FFF_ManMissileLauncher.reportString>미사일 발사대 조작 중.</FFF_ManMissileLauncher.reportString>
-  <FFF_ComputeFiringSolution.reportString>TargetA에서 사격 제원 계산 중.</FFF_ComputeFiringSolution.reportString>
-  <FFF_RemovePlatformJob.reportString>플랫폼 제거 중.</FFF_RemovePlatformJob.reportString>
-  <FFF_BuildPileBeam.reportString>TargetA에 강철 보 설치 중.</FFF_BuildPileBeam.reportString>
-  <FFF_InitiateTransfer.reportString>TargetA에서 이송선 발진 절차 진행 중.</FFF_InitiateTransfer.reportString>
 </LanguageData>
