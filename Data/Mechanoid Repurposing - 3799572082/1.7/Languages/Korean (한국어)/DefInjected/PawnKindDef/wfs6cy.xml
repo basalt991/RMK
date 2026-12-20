@@ -22,6 +22,10 @@
   <MR_ChimeraClassWaster.label>키메라 웨이스터</MR_ChimeraClassWaster.label>
   <!--Original=chimera starjack-->
   <MR_ChimeraClassStarjack.label>키메라 스타잭</MR_ChimeraClassStarjack.label>
+  <!--Original=chimera skirmisher-->
+  <MR_ChimeraClassSkirmisher.label>키메라 스커미셔</MR_ChimeraClassSkirmisher.label>
+  <!--Original=chimera zealot-->
+  <MR_ChimeraClassZealot.label>키메라 질럿</MR_ChimeraClassZealot.label>
   <!--Original=chimera reaver-->
   <MR_ChimeraReaver.label>키메라 리버</MR_ChimeraReaver.label>
   <!--Original=chimera gunner-->
@@ -34,6 +38,18 @@
   <MR_ChimeraBreacher.label>키메라 브리처</MR_ChimeraBreacher.label>
   <!--Original=chimera suicider-->
   <MR_ChimeraSuicider.label>키메라 수어사이더</MR_ChimeraSuicider.label>
+  <!--Original=chimera beast-->
+  <MR_ChimeraBeast.label>키메라 비스트</MR_ChimeraBeast.label>
   <!--Original=chimera juggernaut-->
   <MR_ChimeraJuggernaut.label>키메라 저거너트</MR_ChimeraJuggernaut.label>
+  <!--Original=urchin-->
+  <MR_Crawler.label>어친</MR_Crawler.label>
+  <!--Original=urchins-->
+  <MR_Crawler.labelPlural>어친</MR_Crawler.labelPlural>
+  <!--Original=exostrider-->
+  <MR_Exostrider.label>엑소스트라이더</MR_Exostrider.label>
+  <!--Original=donatello-->
+  <MR_TurretWalkerSmall.label>도나텔로</MR_TurretWalkerSmall.label>
+  <!--Original=crypt-->
+  <MR_TurretWalkerBig.label>크립트</MR_TurretWalkerBig.label>
 </LanguageData>

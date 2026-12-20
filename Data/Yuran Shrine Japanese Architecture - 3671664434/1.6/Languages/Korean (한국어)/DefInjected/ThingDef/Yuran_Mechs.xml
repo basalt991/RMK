@@ -5,7 +5,7 @@
   <Yuran_Mech_Maid.label>봉령기관·영월의 시종</Yuran_Mech_Maid.label>
   <Yuran_Mech_Maid.description>「벚꽃 정원의 작은 토끼여, 아침마다 떨어진 꽃잎을 쓸어 봄바람을 맞이하고, 한 번 웃어 세상을 따뜻하게 하네」\n\n유란의 기관사와 무녀가 함께 제작한 생활형 봉령기관입니다.\n전투형과 달리 월토 시우는 대형 무장을 탑재하지 않고, 정화된 영성 핵과 다수의 복잡한 장치를 사용하여 복잡하고 고차원적인 감정과 충성스럽게 봉사하려는 뜻을 이해할 수 있도록 했습니다.\n그녀는 정식 메이드 예복을 갖춰 입고 운반, 청소, 건설, 원예, 제작, 요리 및 의료 업무를 담당하는 뛰어나고 만능인 귀여운 시종입니다.\n전투를 위해 태어난 것은 아니지만, 위험에 처했을 때 자신과 다른 사람을 보호할 수 있도록 「만엽 전륜수총」을 장비하고 있습니다.</Yuran_Mech_Maid.description>
 
-  <Yuran_Revoler.label>만엽 전륜수총</Yuran_Revoler.label> <Yuran_Revoler.description>고대 양식의 더블액션 리볼버입니다. 위력은 그리 강하지 않지만 권총치고 사거리가 준수하고, 빠르게 꺼내 쏠 수 있습니다.</Yuran_Revoler.description>
+  <Yuran_Revoler.label>만엽 전륜수총</Yuran_Revoler.label> <Yuran_Revoler.description>「만엽포강」에서 개량된 대구경 전륜수총으로, 같은 기종의 탄환을 사용합니다. 강한 반동을 지녔으며, 본래 영월의 시종에게 자기방어 능력을 갖추게 하기 위해 개발되었습니다.</Yuran_Revoler.description>
 
   <!-- ==================== 封灵机关·月兔卫侍 ==================== -->
   <Yuran_Mech_Maidsis.label>봉령기관·영월의 호위</Yuran_Mech_Maidsis.label>
@@ -13,7 +13,7 @@
 
 <!-- ==================== 桜矢大铳 ==================== -->
   <Yuran_600Rifle.label>앵시대총</Yuran_600Rifle.label>
-  <Yuran_600Rifle.description>고대 양식의 대형 리볼버입니다. 긴 총열을 갖추어 사거리가 조금 더 길어졌지만, 발사 후 다시 준비하는 데 시간이 더 걸립니다.</Yuran_600Rifle.description>
+  <Yuran_600Rifle.description>「앵시」에서 개량된 대구경 로켓 사냥용 소총으로, 같은 기종의 「화아」 추진 로켓을 사용합니다. 육중하고 긴 총열 덕분에 사거리와 정확도가 크게 향상되었습니다. 강한 반동을 지녔으며, 본래 영월의 호위에게 자기방어 능력을 갖추게 하기 위해 개발되었습니다.</Yuran_600Rifle.description>
 
   <!-- ==================== 封灵机关·炎狐武侍 ==================== -->
   <Yuran_Mech_SamuraiFox.label>봉령기관·홍련의 여우무사</Yuran_Mech_SamuraiFox.label>

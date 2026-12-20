@@ -1,0 +1,17 @@
+BuildRule:
+  Binding:
+    PackageID: ["fluff.fcmbear"]
+    Mode: "None"
+    Dependency: "Independent"
+  Order:
+    After: 
+    Before: 
+  Version:
+    Default: "1.6"
+    LeftBoundary: 
+    RightBoundary: 
+    Designate: 
+    Ban: 
+Metadata:
+  WorkshopID: "3463695410"
+  ModName: "[Curvaceous Mechanoid]The Teddy bear [1.5]"

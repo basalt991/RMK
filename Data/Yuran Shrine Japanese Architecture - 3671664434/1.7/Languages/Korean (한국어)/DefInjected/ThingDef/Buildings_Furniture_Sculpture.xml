@@ -58,7 +58,6 @@
   <Yuran_Sarcophagus.description>"「꽃잎은 석관 앞에 흩날리고, 문 하나로 속세를 등지니 봄이 오면 고인이 잠들도다」\n\n바위로 튼튼하게 축조된 무덤입니다. 문을 닫는 순간 외부의 시간과 완전히 단절되며, 묘실 안의 육신은 세월의 침식으로부터 온전히 보호됩니다.\n\n★안장된 시신은 부패하지 않고 영원히 보존됩니다.</Yuran_Sarcophagus.description>
 
 
-
 <Yuran_Statue_rabbitsmall.label>월백 신사 토끼상【소】</Yuran_Statue_rabbitsmall.label>
 <Yuran_Statue_rabbitsmall.description>고대 신사에 세워진 토끼 형상의 신사. 돌로 된 몸에는 온통 이끼가 끼어 있습니다. 마치, 두 귀는 하늘을 향해 아직도 신의 뜻을 듣고 있는 것 같네요.</Yuran_Statue_rabbitsmall.description>
 
@@ -97,5 +96,11 @@
 
 <Yuran_Statue_pagodasmall.label>고사 불탑【소】</Yuran_Statue_pagodasmall.label>
 <Yuran_Statue_pagodasmall.description>참배를 위해 세워진 오래된 불탑입니다. 세월이 겉면을 닳게 하였으나 오히려 더욱 고요하고 엄숙한 분위기를 자아냅니다.</Yuran_Statue_pagodasmall.description>
+
+
+
+
+
+
 
 </LanguageData>
